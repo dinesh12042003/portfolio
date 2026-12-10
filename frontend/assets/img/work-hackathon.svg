@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Hackathon web app illustration">
+  <rect width="800" height="560" fill="#141414"/>
+  <g stroke="#f4f1ea" stroke-opacity=".06">
+    <path d="M0 80H800M0 160H800M0 240H800M0 320H800M0 400H800M0 480H800"/>
+    <path d="M80 0V560M160 0V560M240 0V560M320 0V560M400 0V560M480 0V560M560 0V560M640 0V560M720 0V560"/>
+  </g>
+  <text x="400" y="330" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="240" fill="#ff5a1f">&lt;/&gt;</text>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="15">
+    <rect x="70" y="70" width="230" height="40" rx="20" fill="none" stroke="#f4f1ea" stroke-opacity=".4"/>
+    <text x="185" y="96" text-anchor="middle" fill="#f4f1ea">T-Hub · T-Works</text>
+    <rect x="560" y="440" width="170" height="40" rx="20" fill="#f4f1ea"/>
+    <text x="645" y="466" text-anchor="middle" fill="#141414">idea → shipped</text>
+  </g>
+  <g fill="#f4f1ea" fill-opacity=".5" font-family="ui-monospace, Menlo, monospace" font-size="13">
+    <text x="70" y="450">const idea = await build();</text>
+    <text x="70" y="472">deploy(idea);</text>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Multi-sensor fire detection illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#ff5a1f"/>
+      <stop offset=".55" stop-color="#ff8a3d"/>
+      <stop offset="1" stop-color="#ffd2a8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg)"/>
+  <g fill="none" stroke="#141414" stroke-opacity=".12">
+    <path d="M0 140H800M0 280H800M0 420H800"/>
+  </g>
+  <g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 330 L120 320 L180 335 L240 300 L300 318 L360 240 L400 150 L440 250 L500 290 L560 280 L620 300 L700 290 L760 300" stroke="#141414"/>
+    <path d="M40 380 L120 376 L180 384 L240 370 L300 372 L360 330 L400 290 L440 335 L500 360 L560 356 L620 366 L700 360 L760 364" stroke="#141414" stroke-opacity=".45"/>
+    <path d="M40 420 L120 418 L180 422 L240 414 L300 416 L360 396 L400 372 L440 400 L500 410 L560 408 L620 414 L700 410 L760 412" stroke="#f4f1ea"/>
+  </g>
+  <circle cx="400" cy="150" r="12" fill="#141414"/>
+  <circle cx="400" cy="150" r="28" fill="none" stroke="#141414" stroke-width="2"/>
+  <circle cx="400" cy="150" r="46" fill="none" stroke="#141414" stroke-opacity=".35" stroke-width="2"/>
+  <rect x="440" y="96" width="190" height="44" rx="22" fill="#141414"/>
+  <text x="535" y="124" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="15" fill="#f4f1ea">FIRE DETECTED</text>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#141414">
+    <text x="40" y="490">temp</text><text x="110" y="490" fill-opacity=".55">smoke</text><text x="190" y="490" fill="#f4f1ea">CO</text>
+    <text x="760" y="490" text-anchor="end">rTPNN</text>
+  </g>
+</svg>

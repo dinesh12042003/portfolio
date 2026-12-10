@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Automation workflow illustration">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#141414" fill-opacity=".12"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="560" fill="#efe6d8"/>
+  <rect width="800" height="560" fill="url(#dots)"/>
+  <g fill="none" stroke="#141414" stroke-width="2.5" stroke-linecap="round">
+    <path d="M210 200 C 280 200, 280 280, 350 280"/>
+    <path d="M210 360 C 280 360, 280 280, 350 280"/>
+    <path d="M470 280 C 530 280, 530 180, 590 180"/>
+    <path d="M470 280 C 530 280, 530 380, 590 380"/>
+  </g>
+  <g>
+    <rect x="90" y="160" width="120" height="80" rx="18" fill="#f4f1ea" stroke="#141414" stroke-width="2.5"/>
+    <circle cx="122" cy="200" r="14" fill="#ff5a1f"/>
+    <rect x="144" y="190" width="50" height="7" rx="3.5" fill="#141414"/>
+    <rect x="144" y="204" width="34" height="7" rx="3.5" fill="#141414" fill-opacity=".3"/>
+
+    <rect x="90" y="320" width="120" height="80" rx="18" fill="#f4f1ea" stroke="#141414" stroke-width="2.5"/>
+    <path d="M110 360 l10 -12 l10 12 l10 -12" fill="none" stroke="#ff5a1f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="150" y="350" width="44" height="7" rx="3.5" fill="#141414"/>
+    <rect x="150" y="364" width="30" height="7" rx="3.5" fill="#141414" fill-opacity=".3"/>
+
+    <rect x="350" y="230" width="120" height="100" rx="22" fill="#141414"/>
+    <path d="M393 262 l26 18 l-26 18 z" fill="#ff5a1f"/>
+    <text x="410" y="318" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#f4f1ea" fill-opacity=".7">trigger</text>
+
+    <rect x="590" y="140" width="120" height="80" rx="18" fill="#f4f1ea" stroke="#141414" stroke-width="2.5"/>
+    <path d="M612 172 h28 M612 184 h40 M612 196 h20" stroke="#141414" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="684" cy="180" r="12" fill="none" stroke="#ff5a1f" stroke-width="3"/>
+
+    <rect x="590" y="340" width="120" height="80" rx="18" fill="#ff5a1f"/>
+    <path d="M628 380 l12 12 l26 -26" fill="none" stroke="#141414" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="#141414">
+    <circle cx="210" cy="200" r="6"/><circle cx="210" cy="360" r="6"/>
+    <circle cx="350" cy="280" r="6"/><circle cx="470" cy="280" r="6"/>
+    <circle cx="590" cy="180" r="6"/><circle cx="590" cy="380" r="6"/>
+  </g>
+  <text x="90" y="480" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#141414" fill-opacity=".55">webhook → apps_script → n8n → site</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Agent network illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1714"/>
+      <stop offset="1" stop-color="#2a1e16"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ff5a1f" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#f4f1ea" stroke-opacity=".05"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg)"/>
+  <rect width="800" height="560" fill="url(#grid)"/>
+  <circle cx="400" cy="280" r="230" fill="url(#glow)"/>
+  <g stroke="#f4f1ea" stroke-opacity=".35" stroke-width="1.5" fill="none">
+    <path d="M400 280 L200 150"/><path d="M400 280 L610 140"/>
+    <path d="M400 280 L180 400"/><path d="M400 280 L620 410"/>
+    <path d="M400 280 L400 90"/><path d="M400 280 L400 470"/>
+    <path d="M200 150 L400 90 L610 140"/><path d="M180 400 L400 470 L620 410"/>
+    <path d="M200 150 L180 400" stroke-dasharray="4 8"/><path d="M610 140 L620 410" stroke-dasharray="4 8"/>
+  </g>
+  <circle cx="400" cy="280" r="150" fill="none" stroke="#ff5a1f" stroke-opacity=".5" stroke-dasharray="2 10"/>
+  <circle cx="400" cy="280" r="62" fill="#ff5a1f"/>
+  <circle cx="400" cy="280" r="78" fill="none" stroke="#ff5a1f" stroke-opacity=".4"/>
+  <text x="400" y="292" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="34" fill="#1a1714">AI</text>
+  <g fill="#f4f1ea">
+    <circle cx="200" cy="150" r="16"/><circle cx="610" cy="140" r="16"/>
+    <circle cx="180" cy="400" r="16"/><circle cx="620" cy="410" r="16"/>
+    <circle cx="400" cy="90" r="11"/><circle cx="400" cy="470" r="11"/>
+  </g>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#f4f1ea" fill-opacity=".7">
+    <text x="226" y="146">agent.plan()</text>
+    <text x="474" y="124">mcp://tools</text>
+    <text x="70" y="430">retrieve()</text>
+    <text x="640" y="440">foundry.deploy</text>
+  </g>
+  <g fill="#ff5a1f">
+    <circle cx="300" cy="215" r="4"/><circle cx="505" cy="210" r="4"/><circle cx="510" cy="345" r="4"/>
+  </g>
+</svg>

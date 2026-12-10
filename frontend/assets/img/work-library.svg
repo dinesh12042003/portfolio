@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Virtual library illustration">
+  <rect width="800" height="560" fill="#d9dccf"/>
+  <rect x="120" y="70" width="560" height="400" rx="20" fill="#f4f1ea" stroke="#141414" stroke-width="2.5"/>
+  <path d="M120 112 H680" stroke="#141414" stroke-width="2.5"/>
+  <g fill="#141414"><circle cx="146" cy="91" r="6"/><circle cx="168" cy="91" r="6" fill-opacity=".4"/><circle cx="190" cy="91" r="6" fill-opacity=".2"/></g>
+  <rect x="230" y="82" width="340" height="18" rx="9" fill="#141414" fill-opacity=".08"/>
+  <rect x="156" y="140" width="220" height="16" rx="8" fill="#141414"/>
+  <rect x="156" y="166" width="150" height="10" rx="5" fill="#141414" fill-opacity=".3"/>
+  <g>
+    <rect x="160" y="230" width="38" height="190" rx="4" fill="#141414"/>
+    <rect x="204" y="250" width="30" height="170" rx="4" fill="#ff5a1f"/>
+    <rect x="240" y="220" width="44" height="200" rx="4" fill="#6b7a5e"/>
+    <rect x="290" y="260" width="28" height="160" rx="4" fill="#141414" fill-opacity=".75"/>
+    <rect x="324" y="236" width="40" height="184" rx="4" fill="#e8b38a"/>
+    <g transform="rotate(14 400 420)"><rect x="378" y="250" width="36" height="170" rx="4" fill="#141414"/></g>
+    <rect x="150" y="420" width="290" height="8" rx="4" fill="#141414"/>
+  </g>
+  <g>
+    <rect x="480" y="200" width="160" height="56" rx="12" fill="#141414" fill-opacity=".06"/>
+    <rect x="496" y="216" width="24" height="24" rx="5" fill="#ff5a1f"/>
+    <rect x="532" y="218" width="90" height="8" rx="4" fill="#141414"/>
+    <rect x="532" y="232" width="60" height="7" rx="3.5" fill="#141414" fill-opacity=".3"/>
+    <rect x="480" y="268" width="160" height="56" rx="12" fill="#141414" fill-opacity=".06"/>
+    <rect x="496" y="284" width="24" height="24" rx="5" fill="#6b7a5e"/>
+    <rect x="532" y="286" width="80" height="8" rx="4" fill="#141414"/>
+    <rect x="532" y="300" width="50" height="7" rx="3.5" fill="#141414" fill-opacity=".3"/>
+    <rect x="480" y="336" width="160" height="56" rx="12" fill="#141414" fill-opacity=".06"/>
+    <rect x="496" y="352" width="24" height="24" rx="5" fill="#141414"/>
+    <rect x="532" y="354" width="96" height="8" rx="4" fill="#141414"/>
+    <rect x="532" y="368" width="40" height="7" rx="3.5" fill="#141414" fill-opacity=".3"/>
+  </g>
+  <text x="400" y="516" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#141414" fill-opacity=".55">HTML · CSS · Django</text>
+</svg>

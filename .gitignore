@@ -1,0 +1,18 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+
+# Original source files (copies used by the site live in frontend/assets)
+/Dinesh.jpeg
+/Dinesh_Resume*.pdf
+/Profile*.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
