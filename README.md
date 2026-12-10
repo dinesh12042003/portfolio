@@ -4,10 +4,10 @@ Personal portfolio site, built with plain HTML, CSS and JavaScript (no framework
 
 ## Run locally
 
-Open `frontend/index.html` in a browser, or serve the folder (static only, Mira uses built-in answers):
+Open `docs/index.html` in a browser, or serve the folder (static only, Mira uses built-in answers):
 
 ```bash
-cd frontend
+cd docs
 python -m http.server 8000
 ```
 
@@ -20,12 +20,12 @@ Then visit http://localhost:8000.
 1. Copy `.env.example` to `.env` and set `GROQ_API_KEY`.
 2. Run `python main.py` and open http://localhost:8000.
 
-The key stays on the server and is never sent to the browser. If the backend or key is unavailable (for example on static hosting), Mira answers from built-in Q&A in `frontend/chatbot.js`.
+The key stays on the server and is never sent to the browser. If the backend or key is unavailable (for example on static hosting), Mira answers from built-in Q&A in `docs/chatbot.js`.
 
 ## Structure
 
 ```
-frontend/
+docs/
   index.html     page markup
   styles.css     design system, layout, animations
   script.js      loader, scroll reveals, cursor, counters, timeline, FAQ

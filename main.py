@@ -1,7 +1,7 @@
 """
 Portfolio server + Mira chatbot backend.
 
-- Serves the static site in ./frontend
+- Serves the static site in ./docs
 - POST /api/chat  -> forwards the conversation to Groq, keeping the API key server-side
 - GET  /api/health -> {"llm": true|false} so the widget knows whether the LLM is available
 
@@ -25,7 +25,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-STATIC_DIR = ROOT / "frontend"
+STATIC_DIR = ROOT / "docs"
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
 
 
