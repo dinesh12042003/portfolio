@@ -6,6 +6,7 @@ __pycache__/
 # Secrets
 .env
 .env.*
+!.env.example
 
 # Original source files (copies used by the site live in frontend/assets)
 /Dinesh.jpeg
